@@ -23,7 +23,12 @@ fn test_soap() {
         </s:Envelope>
         "#;
 
-    let actual = soap(app_data, &None).unwrap();
+    let actual = soap(
+        app_data,
+        &None,
+        &Url::parse("http://www.example.com").unwrap(),
+    )
+    .unwrap();
 
     println!("{}", actual);
     println!("{}", expected);

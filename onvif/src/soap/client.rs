@@ -310,6 +310,8 @@ impl Client {
                     if f.is_unauthorized() {
                         return Err(Error::Authorization("Unauthorized".to_string()));
                     }
+
+                    return Err(Error::Fault(f));
                 }
             }
 

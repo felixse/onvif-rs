@@ -8,3 +8,4 @@ license = "MIT"
 async-trait = "0.1"
 thiserror = "1"
 yaserde = "0.7"
+soap_envelope = { path = "../xsd_rs/soap_envelope" }

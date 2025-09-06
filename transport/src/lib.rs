@@ -18,6 +18,8 @@ pub enum Error {
     Timeout(String),
     #[error("Protocol error: {0}")]
     Protocol(String),
+    #[error("Fault")]
+    Fault(Box<soap_envelope::Fault>),
     #[error("Other: {0}")]
     Other(String),
 }

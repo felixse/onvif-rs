@@ -1,3 +1,5 @@
+#![allow(non_local_definitions)]
+
 use validate::Validate;
 use yaserde_derive::{YaDeserialize, YaSerialize};
 

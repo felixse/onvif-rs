@@ -1,4 +1,5 @@
 #![allow(clippy::derive_partial_eq_without_eq)]
+#![allow(non_local_definitions)]
 
 use validate::Validate;
 use ws_addr as wsa;

@@ -1,3 +1,5 @@
+#![allow(non_local_definitions)]
+
 use super::*;
 use crate::utils::xml_eq::assert_xml_eq;
 use schema::soap_envelope::{FaultcodeEnum, Reasontext, Subcode};

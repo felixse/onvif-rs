@@ -119,10 +119,12 @@ fn test_get_fault() {
         fault.reason.text,
         vec![
             Reasontext {
-                lang: "en".to_string()
+                lang: "en".to_string(),
+                value: "fault reason 1".to_string()
             },
             Reasontext {
-                lang: "en".to_string()
+                lang: "en".to_string(),
+                value: "fault reason 2".to_string()
             }
         ]
     );

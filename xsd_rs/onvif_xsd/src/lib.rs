@@ -2147,7 +2147,7 @@ pub struct Scope {
 impl Validate for Scope {}
 
 #[derive(PartialEq, Debug, YaSerialize, YaDeserialize)]
-#[yaserde(prefix = "tt", namespace = "tt: http://www.onvif.org/ver10/schema")]
+#[yaserde(prefix = "tt")]
 pub enum DiscoveryMode {
     Discoverable,
     NonDiscoverable,
